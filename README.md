@@ -15,14 +15,14 @@ A modern **Grade Report Generator** built with **React** and **Tailwind CSS**. T
 - Add multiple courses dynamically
 - Automatic grade point calculation
 - Real-time SGPA calculation
-- Generate and download a professional PDF report
+- Generate and download a PDF report
 - Displays:
   - Total Courses
   - Total Credits Earned
   - Total Grade Points
   - SGPA
 - Built-in Grade Scale Reference
-- Modern and responsive user interface
+- Modern user interface
 
 ---
 
