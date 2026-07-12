@@ -21,13 +21,25 @@ const grades = [
     grade: "B+",
     title: "Good",
     points: "07 Points",
-    color: "bg-blue-400",
+    color: "bg-sky-500",
   },
   {
     grade: "B",
-    title: "Average",
+    title: "Above Average",
     points: "06 Points",
-    color: "bg-blue-300",
+    color: "bg-cyan-500",
+  },
+  {
+    grade: "C",
+    title: "Average",
+    points: "05 Points",
+    color: "bg-green-500",
+  },
+  {
+    grade: "U",
+    title: "Fail",
+    points: "00 Points",
+    color: "bg-red-500",
   }
 ];
 
