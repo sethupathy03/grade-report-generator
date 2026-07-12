@@ -38,30 +38,40 @@ A modern **Grade Report Generator** built with **React** and **Tailwind CSS**. T
 ## Project Structure
 
 
-src/
+grade-report-generator/
 │
-├── components/
-│   ├── GradeScale.jsx
-│   ├── Header.jsx
-│   ├── Navbar.jsx
-│   ├── ResultCard.jsx
-│   ├── Subject.jsx
-│   └── SubjectDetails.jsx
+├── public/
+│   ├── favicon.svg
+│   └── preview.jpg
+│
+├── src/
+│   ├── components/
+│   │   ├── GradeScale.jsx
+│   │   ├── Header.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── ResultCard.jsx
+│   │   ├── Subject.jsx
+│   │   └── SubjectDetails.jsx
+│   │
+│   ├── App.jsx
+│   └── main.jsx
 │
 │
-├── App.jsx
-└── main.jsx
+├── eslint.config.js
+├── index.html
+├── package.json
+├── README.md
+└── vite.config.js
 
 
----
 
 ## SGPA Calculation
 
 The application calculates SGPA using the standard formula:
 
-```
+
 SGPA = Σ(Credit × Grade Point) / Σ(Credits)
-```
+
 
 Example:
 
@@ -71,7 +81,7 @@ Example:
 | Physics | 3 | A+ | 9 |
 | Java | 4 | A | 8 |
 
-```
+
 Total Grade Points = (4×10) + (3×9) + (4×8)
 
 Total Credits = 11
@@ -111,7 +121,7 @@ Generate a professional grade report in PDF format containing:
 
 ## Live Demo
 
-https://yourusername.github.io/grade-report-generator/
+https://sethupathy03.github.io/grade-report-generator/
 
 ---
 
