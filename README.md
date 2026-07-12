@@ -1,6 +1,6 @@
 # Grade Report Generator
 
-A modern **Grade Report Generator** built with **React** and **Tailwind CSS**. The application allows students to enter their subjects, credits, and grades, automatically calculate their SGPA, and generate a professional PDF grade report.
+A modern **Grade Report Generator** built with **React** and **Tailwind CSS**. The application allows students to enter their course details, credits, and grades, automatically calculate their **Semester Grade Point Average (SGPA)**, and generate a professional PDF grade report.
 
 ---
 
@@ -12,32 +12,34 @@ A modern **Grade Report Generator** built with **React** and **Tailwind CSS**. T
 
 ## Features
 
--  Add unlimited subjects
--  Automatic Grade Point calculation
--  Real-time SGPA calculation
--  Displays:
-  - Total Subjects
-  - Total Credits
-  - Grade Points Earned
--  Grade Scale Reference
--  Export Grade Report as PDF
+- Add multiple courses dynamically
+- Automatic grade point calculation
+- Real-time SGPA calculation
+- Generate and download a professional PDF report
+- Displays:
+  - Total Courses
+  - Total Credits Earned
+  - Total Grade Points
+  - SGPA
+- Built-in Grade Scale Reference
+- Modern and responsive user interface
 
 ---
 
 ## Built With
 
-- React
-- Vite
-- Tailwind CSS
-- JavaScript (ES6+)
-- React Icons
-- jsPDF
+- **React**
+- **Vite**
+- **Tailwind CSS**
+- **JavaScript (ES6+)**
+- **React Icons**
+- **jsPDF**
 
 ---
 
 ## Project Structure
 
-
+```text
 grade-report-generator/
 │
 ├── public/
@@ -56,63 +58,65 @@ grade-report-generator/
 │   ├── App.jsx
 │   └── main.jsx
 │
-│
 ├── eslint.config.js
 ├── index.html
 ├── package.json
 ├── README.md
 └── vite.config.js
+```
 
+---
 
 
 ## SGPA Calculation
 
 The application calculates SGPA using the standard formula:
 
-
+```text
 SGPA = Σ(Credit × Grade Point) / Σ(Credits)
+```
 
+### Example
 
-Example:
-
-| Subject | Credits | Grade | Grade Point |
-|----------|--------:|-------|------------:|
+| Course | Credits | Grade | Grade Point |
+| ------- | -------: | :---: | ----------: |
 | Math | 4 | O | 10 |
 | Physics | 3 | A+ | 9 |
 | Java | 4 | A | 8 |
 
-
-Total Grade Points = (4×10) + (3×9) + (4×8)
+```text
+Total Grade Points = (4 × 10) + (3 × 9) + (4 × 8)
+                   = 99
 
 Total Credits = 11
 
-SGPA = Grade Points / Total Credits
+SGPA = 99 / 11 = 9.00
 ```
 
 ---
 
 ## Supported Grades
 
-| Grade | Points |
-|--------|-------:|
-| O | 10 |
-| A+ | 9 |
-| A | 8 |
-| B+ | 7 |
-| B | 6 |
-| C | 5 |
-| U | 0 |
+| Grade | Description | Grade Point |
+| :---: | ----------- | ----------: |
+| O | Outstanding | 10 |
+| A+ | Excellent | 9 |
+| A | Very Good | 8 |
+| B+ | Good | 7 |
+| B | Above Average | 6 |
+| C | Average | 5 |
+| U | Fail | 0 |
 
 ---
 
 ## PDF Report
 
-Generate a professional grade report in PDF format containing:
+The generated PDF report includes:
 
 - Course Name
 - Credits
-- Grades
-- Grade Points
+- Grade
+- Grade Point
 - Total Credits Earned
 - SGPA
 - Result Status
@@ -121,7 +125,7 @@ Generate a professional grade report in PDF format containing:
 
 ## Live Demo
 
-https://sethupathy03.github.io/grade-report-generator/
+🔗 **https://sethupathy03.github.io/grade-report-generator/**
 
 ---
 
@@ -129,6 +133,7 @@ https://sethupathy03.github.io/grade-report-generator/
 
 **Sethupathy V**
 
-GitHub: https://github.com/sethupathy03
+- **GitHub:** https://github.com/sethupathy03
+- **LinkedIn:** https://linkedin.com/in/sethupathyv
 
-LinkedIn: https://linkedin.com/in/sethupathyv
+---
