@@ -19,15 +19,15 @@ function App() {
     <>
       <Navbar />
       <Header subjects={subjects} sgpa={sgpa} isPass={isPass} />
-      <div className="flex flex-row gap-3 p-2 justify-around">
+      <div className="flex flex-row gap-3 px-4 py-2 justify-around">
         {/* Left Column */}
-        <div className="flex flex-col gap-6 w-[500px]">
+        <div className="flex flex-col gap-6 py-3 w-[500px]">
           <ResultCard subjects={subjects} />
           <GradeScale />
         </div>
 
         {/* Right Column */}
-        <div className="flex flex-col gap-3 w-[600px]">
+        <div className="flex flex-col gap-6 py-3 w-[700px]">
           <Subject onAddSubject={addSubject}/>
           <SubjectDetails subjects={subjects}/>
         </div>

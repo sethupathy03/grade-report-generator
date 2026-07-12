@@ -8,7 +8,7 @@ function Subject({ onAddSubject }) {
     const [points,setPoints] = useState(0.00);
     function calculatePoints(credits,grade){
         const gradeMap = {"O":10,"A+" : 9,"A" : 8,"B+" : 7,"B" : 6};
-        const val = (gradeMap[grade] || 0) * (credits || 0);
+        const val = (gradeMap[grade] || 0.00) * (credits || 0.00);
         setPoints(val.toFixed(2));
     }
     function addHandle(){
@@ -37,7 +37,7 @@ function Subject({ onAddSubject }) {
           value={subject.name}
           onChange={(e) => setSubject({...subject,name:e.target.value})}
           type="text"
-          className="px-4 border rounded-lg border-[#E0E2EC] py-2.5 outline-none w-full bg-[#F8F9FE]"
+          className="px-4 border-2 rounded-lg border-[#E0E2EC] py-2.5 outline-none w-full bg-[#F8F9FE]"
           placeholder="e.g. Advanced Mathematics"
         />
       </div>
@@ -54,7 +54,7 @@ function Subject({ onAddSubject }) {
                 calculatePoints(e.target.value,subject.grade)
                 }
             }
-            className="px-4 border rounded-lg border-[#E0E2EC] py-2.5 outline-none w-full bg-[#F8F9FE]"
+            className="px-4 border-2 rounded-lg border-[#E0E2EC] py-2.5 outline-none w-full bg-[#F8F9FE]"
             placeholder="4"
             type="number"
           />
@@ -70,7 +70,7 @@ function Subject({ onAddSubject }) {
                 calculatePoints(subject.credits,e.target.value)
                 }
             } 
-            className="w-full rounded-lg border border-[#E0E2EC] bg-[#F8F9FE] px-4 py-2.5 outline-none text-[#4B5563]">
+            className="w-full rounded-lg border-2 border-[#E0E2EC] bg-[#F8F9FE] px-4 py-3 outline-none text-[#4B5563]">
             <option>Select Grade</option>
             <option>O</option>
             <option>A+</option>

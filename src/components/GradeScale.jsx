@@ -17,6 +17,18 @@ const grades = [
     points: "08 Points",
     color: "bg-blue-500",
   },
+  {
+    grade: "B+",
+    title: "Good",
+    points: "07 Points",
+    color: "bg-blue-400",
+  },
+  {
+    grade: "B",
+    title: "Average",
+    points: "06 Points",
+    color: "bg-blue-300",
+  }
 ];
 
 export default function GradeScale() {

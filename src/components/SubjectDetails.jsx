@@ -10,7 +10,7 @@ function SubjectDetails({ subjects }) {
       {/* Use gap-y-4 for vertical space between rows */}
       <div className="flex flex-col gap-y-4">
         {/* Each row uses a grid to ensure columns align perfectly */}
-        <div className="p-4 bg-[#F0F2FE] rounded-lg grid grid-cols-4 text-center items-center">
+        <div className="p-4 bg-[#F0F2FE] border-2 border-[#E0E2EC] rounded-lg grid grid-cols-4 text-center items-center">
           <span className="text-left font-semibold">Subject</span>
           <span className="font-semibold">Credits</span>
           <span className="font-semibold">Grade</span>
@@ -18,8 +18,8 @@ function SubjectDetails({ subjects }) {
         </div>
         {subjects.map((s) => {
             return (
-                <div className="p-4 bg-[#F0F2FE] rounded-lg grid grid-cols-4 text-center items-center">
-                    <span className="text-left font-medium">{s.name}</span>
+                <div className="p-4 bg-[#F0F2FE] border-2 border-[#E0E2EC] rounded-lg grid grid-cols-4 text-center items-center">
+                    <span className="text-left font-medium uppercase">{s.name}</span>
                     <span>{s.credits}</span>
                     <span>{s.grade}</span>
                     <span>{s.points}</span>

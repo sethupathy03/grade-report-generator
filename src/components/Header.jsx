@@ -34,7 +34,7 @@ function Header({ subjects, sgpa, isPass }) {
 }
   return (
     <>
-      <div className="flex flex-row justify-between p-12">
+      <div className="flex flex-row justify-between p-8">
         <h2 className="font-semibold text-2xl">Grade Report Generator</h2>
         <div>
           <button
