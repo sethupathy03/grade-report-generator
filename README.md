@@ -6,7 +6,7 @@ A modern **Grade Report Generator** built with **React** and **Tailwind CSS**. T
 
 ## Preview
 
-[Grade Report Generator](./public/preview.jpg)
+![Grade Report Generator](./public/preview.jpg)
 
 ---
 
